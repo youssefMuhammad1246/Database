@@ -7,8 +7,8 @@ use language_school2;
 
 ON PRIMARY
 (
-    NAME = LanguageSchool_Primary,
-    FILENAME = 'C:\SQLData\LanguageSchool.mdf',
+    NAME = Language_school_Primary,
+    FILENAME = 'C:\SQLData\language_school2.mdf',
     SIZE = 10MB,
     MAXSIZE = 100MB,
     FILEGROWTH = 5MB
@@ -16,8 +16,8 @@ ON PRIMARY
 
 FILEGROUP FG_LanguageSchool
 (
-    NAME = LanguageSchool_Secondary,
-    FILENAME = 'C:\SQLData\LanguageSchool.ndf',
+    NAME = language_school2_Secondary,
+    FILENAME = 'C:\SQLData\language_school2.ndf',
     SIZE = 10MB,
     MAXSIZE = 100MB,
     FILEGROWTH = 5MB
@@ -25,15 +25,15 @@ FILEGROUP FG_LanguageSchool
 
 LOG ON
 (
-    NAME = LanguageSchool_Log1,
-    FILENAME = 'C:\SQLData\LanguageSchool_Log1.ldf',
+    NAME = language_school2_Log1,
+    FILENAME = 'C:\SQLData\language_school2_Log1.ldf',
     SIZE = 5MB,
     MAXSIZE = 50MB,
     FILEGROWTH = 5MB
 ),
 (
     NAME = LanguageSchool_Log2,
-    FILENAME = 'C:\SQLData\LanguageSchool_Log2.ldf',
+    FILENAME = 'C:\SQLData\language_school2_Log2.ldf',
     SIZE = 5MB,
     MAXSIZE = 50MB,
     FILEGROWTH = 5MB
