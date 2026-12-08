@@ -1,9 +1,4 @@
 
--- ============================================
--- LANGUAGE SCHOOL DATABASE
--- PHASE 1 - DATABASE CREATION
--- ============================================
-
 USE master;
 GO
 
